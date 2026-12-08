@@ -1,22 +1,22 @@
 {
   "files": {
     "main.css": "/nimi-ale-pona/static/css/main.27c21431.chunk.css",
-    "main.js": "/nimi-ale-pona/static/js/main.d7fc3aea.chunk.js",
-    "main.js.map": "/nimi-ale-pona/static/js/main.d7fc3aea.chunk.js.map",
-    "runtime-main.js": "/nimi-ale-pona/static/js/runtime-main.1a4d2559.js",
-    "runtime-main.js.map": "/nimi-ale-pona/static/js/runtime-main.1a4d2559.js.map",
-    "static/js/2.e56f53dd.chunk.js": "/nimi-ale-pona/static/js/2.e56f53dd.chunk.js",
-    "static/js/2.e56f53dd.chunk.js.map": "/nimi-ale-pona/static/js/2.e56f53dd.chunk.js.map",
-    "static/js/3.6980a274.chunk.js": "/nimi-ale-pona/static/js/3.6980a274.chunk.js",
-    "static/js/3.6980a274.chunk.js.map": "/nimi-ale-pona/static/js/3.6980a274.chunk.js.map",
+    "main.js": "/nimi-ale-pona/static/js/main.a1caab1c.chunk.js",
+    "main.js.map": "/nimi-ale-pona/static/js/main.a1caab1c.chunk.js.map",
+    "runtime-main.js": "/nimi-ale-pona/static/js/runtime-main.da74f532.js",
+    "runtime-main.js.map": "/nimi-ale-pona/static/js/runtime-main.da74f532.js.map",
+    "static/js/2.5a3ee447.chunk.js": "/nimi-ale-pona/static/js/2.5a3ee447.chunk.js",
+    "static/js/2.5a3ee447.chunk.js.map": "/nimi-ale-pona/static/js/2.5a3ee447.chunk.js.map",
+    "static/js/3.b315d4d1.chunk.js": "/nimi-ale-pona/static/js/3.b315d4d1.chunk.js",
+    "static/js/3.b315d4d1.chunk.js.map": "/nimi-ale-pona/static/js/3.b315d4d1.chunk.js.map",
     "index.html": "/nimi-ale-pona/index.html",
     "static/css/main.27c21431.chunk.css.map": "/nimi-ale-pona/static/css/main.27c21431.chunk.css.map",
-    "static/js/2.e56f53dd.chunk.js.LICENSE.txt": "/nimi-ale-pona/static/js/2.e56f53dd.chunk.js.LICENSE.txt"
+    "static/js/2.5a3ee447.chunk.js.LICENSE.txt": "/nimi-ale-pona/static/js/2.5a3ee447.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
-    "static/js/runtime-main.1a4d2559.js",
-    "static/js/2.e56f53dd.chunk.js",
+    "static/js/runtime-main.da74f532.js",
+    "static/js/2.5a3ee447.chunk.js",
     "static/css/main.27c21431.chunk.css",
-    "static/js/main.d7fc3aea.chunk.js"
+    "static/js/main.a1caab1c.chunk.js"
   ]
 }
